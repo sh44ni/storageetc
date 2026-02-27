@@ -1,0 +1,5 @@
+logs/
+storage/
+php-storage-manager (1).zip
+*.log
+vendor/

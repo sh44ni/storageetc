@@ -1,0 +1,13 @@
+Options -Indexes
+
+<Files "config.php">
+  Require all denied
+</Files>
+
+RedirectMatch 403 ^/logs/?
+
+<IfModule mod_headers.c>
+  Header set X-Content-Type-Options "nosniff"
+  Header set X-Frame-Options "DENY"
+  Header set Referrer-Policy "strict-origin-when-cross-origin"
+</IfModule>
